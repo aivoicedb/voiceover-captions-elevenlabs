@@ -67,7 +67,7 @@ Avoid ElevenLabs Default voices such as George and Sarah. They expire on Decembe
 
 ## Good to know
 
-- The seconds in the plan are an estimate.
+- The seconds in the plan are an estimate. For script lengths and voices, see the [YouTube Shorts voice guide](https://aivoicedb.com/guides/youtube-shorts).
 - Files are named after your script plus a short code, so a new version never replaces an old one.
 - Captions show your script as you wrote it. If you write "$5", the caption says "$5".
 - If a run stops, run it again. Finished scripts are not paid for twice.
